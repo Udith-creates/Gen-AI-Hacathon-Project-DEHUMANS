@@ -327,9 +327,9 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 **Developed by Team DEHUMANS for the Gen AI Hackathon**
 
 - **Lead Developer**: [@Udith-creates](https://github.com/Udith-creates)
-- **AI/ML Engineer**: [Team Member]
-- **Frontend Developer**: [Team Member]
-- **Backend Developer**: [Team Member]
+- **AI/ML Engineer**: Subhasis Jena
+- **Frontend Developer**: Santhosh
+- **Backend Developer**: Shivanesh G
 
 ---
 
